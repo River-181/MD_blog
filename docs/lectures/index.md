@@ -24,4 +24,5 @@ icon: material/notebook-outline
 
 ## 강의 목록
 
-- TODO: 첫 강의 요약을 추가하세요.
+- [2024-03-04 오리엔테이션 & 기계학습 개요](2024-03-04-intro.md)
+- TODO: 다음 강의 요약을 추가하세요.

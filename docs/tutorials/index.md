@@ -18,6 +18,7 @@ icon: material/tools
 !!! tip "코드 블록"
     `pymdownx.superfences`를 활용하면 여러 언어의 코드를 탭으로 정리할 수 있습니다.
 
-## TODO
+## 실습 목록
 
-- 첫 실습 자료를 작성하세요.
+- [경사하강법으로 선형 회귀 구현하기](linear-regression-gradient-descent.md)
+- TODO: 다음 실습 자료를 작성하세요.

@@ -10,12 +10,15 @@ nav:
   - 홈: index.md
   - 모델 설명:
       - 개요: models/index.md
+      - 선형 회귀: models/linear-regression.md
       - 템플릿: templates/model-template.md
   - 수업 요약:
       - 시작하기: lectures/index.md
+      - 2024-03-04 오리엔테이션: lectures/2024-03-04-intro.md
       - 템플릿: templates/lecture-template.md
   - 실습:
       - 길잡이: tutorials/index.md
+      - 경사하강법 선형 회귀: tutorials/linear-regression-gradient-descent.md
       - 템플릿: templates/tutorial-template.md
   - Streamlit Demo: streamlit-demo/index.md
   - About: about.md

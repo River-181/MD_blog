@@ -18,20 +18,36 @@ mkdocs serve
 
 ```
 .
-├── docs
-│   ├── index.md               # 홈
+├── docs/
+│   ├── index.md               # 홈페이지
 │   ├── about.md               # 소개 & 운영 가이드
+│   ├── lectures/              # 강의 요약 섹션
 │   ├── models/                # 모델 설명 아티클
-│   ├── lectures/              # 수업 요약
 │   ├── tutorials/             # 실습 자료
 │   ├── streamlit-demo/        # Streamlit 앱 실행 안내
-│   ├── templates/             # 문서 템플릿 모음
-│   ├── assets/                # 이미지/다이어그램 자산
-│   └── javascripts/           # MathJax 설정
-├── overrides/                 # Material 테마 오버라이드 (댓글 포함)
-├── mkdocs.yml                 # 사이트 설정
-├── requirements.txt           # Python 의존성
-└── README.md
+│   ├── templates/             # 문서 작성 템플릿
+│   ├── assets/                # 이미지/다이어그램
+│   ├── javascripts/           # MathJax 설정
+│   └── stylesheets/           # CSS 스타일시트
+├── overrides/                 # Material 테마 커스터마이징
+│   ├── main.html              # 메인 템플릿 오버라이드
+│   └── partials/              # 부분 템플릿 (댓글 등)
+├── 강의 요약 파일들/           # 📚 강의 정리 마크다운
+│   ├── 기계학습과 딥러닝_01_Summary_데이터분석기초.md
+│   ├── 기계학습과 딥러닝_02_Summary_탐색적 데이터 분석(EDA).md
+│   └── 기계학습과 딥러닝_03_summary_머신러닝 예측 모델.md
+├── Jupyter 노트북들/          # 📓 실습용 노트북
+│   ├── ML_DL_cnu_02.ipynb
+│   ├── ML_DL_cnu_03.ipynb
+│   ├── ML_DL_cnu_04-1.ipynb
+│   └── ML_DL_cnu_04_2.ipynb
+├── Streamlit 앱들/            # 🚀 데모 애플리케이션
+│   ├── app_1.py
+│   ├── app_2.py
+│   └── app_3.py
+├── mkdocs.yml                 # MkDocs 설정 파일
+├── requirements.txt           # Python 패키지 의존성
+└── README.md                  # 프로젝트 설명서
 ```
 
 ## 문서 작성 흐름

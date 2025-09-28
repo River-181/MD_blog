@@ -23,4 +23,5 @@ icon: material/brain
 
 ## 준비된 문서
 
-- TODO: 첫 모델 문서를 추가하세요.
+- [선형 회귀 (Linear Regression)](linear-regression.md)
+- TODO: 다음 모델 아티클을 추가하세요.
