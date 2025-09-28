@@ -14,6 +14,48 @@ icon: material/home
 - [실습](tutorials/index.md): 코드와 실습 가이드를 단계별로 설명합니다.
 - [Streamlit Demo](streamlit-demo/index.md): `app.py` 기반 데모 실행 방법을 안내합니다.
 
+## 콘텐츠 구조
+
+```mermaid
+graph TD
+    root((프로젝트 루트))
+    root --> docs[docs/]
+    root --> notebooks[notebooks/]
+    root --> streamlit[streamlit-apps/]
+    root --> lectures_dir[lectures/]
+
+    docs --> docs_index[index.md]
+    docs --> models_dir[models/]
+    docs --> lectures_docs[lectures/]
+    docs --> tutorials_dir[tutorials/]
+    docs --> streamlit_doc[streamlit-demo/]
+    docs --> templates_dir[templates/]
+    docs --> assets_dir[assets/]
+
+    models_dir --> linear_reg[models/linear-regression.md]
+    lectures_docs --> intro_lecture[lectures/2024-03-04-intro.md]
+    lectures_docs --> summary1["lectures/기계학습과 딥러닝_01_Summary_데이터분석기초.md"]
+    lectures_docs --> summary2["lectures/기계학습과 딥러닝_02_Summary_탐색적 데이터 분석(EDA).md"]
+    lectures_docs --> summary3["lectures/기계학습과 딥러닝_03_summary_머신러닝 예측 모델.md"]
+    tutorials_dir --> gd_tutorial[tutorials/linear-regression-gradient-descent.md]
+    streamlit_doc --> streamlit_index[streamlit-demo/index.md]
+
+    notebooks --> nb02[ML_DL_cnu_02.ipynb]
+    notebooks --> nb03[ML_DL_cnu_03.ipynb]
+    notebooks --> nb04a[ML_DL_cnu_04-1.ipynb]
+    notebooks --> nb04b[ML_DL_cnu_04_2.ipynb]
+
+    streamlit --> app1[app_1.py]
+    streamlit --> app2[app_2.py]
+    streamlit --> app3[app_3.py]
+```
+
+!!! info "폴더별 역할"
+    - `docs/`: MkDocs가 빌드하는 모든 웹 페이지와 자산을 저장합니다.
+    - `notebooks/`: 강의 실습에 사용한 Jupyter 노트북 아카이브.
+    - `streamlit-apps/`: 강의에서 활용할 Streamlit 데모 코드.
+    - `lectures/`: 추가 강의 자료(원본 PDF, 참고 파일 등)를 보관하는 공간으로 예약해두었습니다.
+
 ## 최신 업데이트
 
 !!! note "업데이트 로그"
