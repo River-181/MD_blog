@@ -1,4 +1,5 @@
-# 기계학습과 딥러닝 노트 사이트
+<<<<<<< HEAD
+# 기계학습과 딥러닝 노트 사이트 (Machine Learning and Deep Learning_CNU)
 
 MkDocs + Material 테마로 구축한 "기계학습과 딥러닝" 강의 노트 아카이브입니다. 강의 요약, 모델 설명, 실습, Streamlit 데모를 한 곳에서 관리합니다.
 
@@ -52,3 +53,7 @@ mkdocs serve
 - `.github/workflows/gh-pages.yml`을 추가해 자동 배포 파이프라인 구성.
 - `mkdocs-mermaid2-plugin`으로 수업 자료의 알고리즘 순서를 시각화.
 - Streamlit 앱을 Streamlit Community Cloud에 업로드하고 링크를 Streamlit Demo 섹션에 추가.
+=======
+# Machine-Learning-and-Deep-Learning_CNU
+머신러닝 딥러닝 강의 정리 노트
+>>>>>>> ed06821993895d30dd81cdb5e51b80e1908744a8
