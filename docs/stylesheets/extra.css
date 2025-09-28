@@ -1,0 +1,15 @@
+:root {
+  --md-primary-fg-color: #3f51b5;
+  --md-accent-fg-color: #536dfe;
+}
+
+/* Emphasize key summary boxes */
+.md-typeset .admonition.summary,
+.md-typeset details.summary {
+  border-color: var(--md-accent-fg-color);
+}
+
+/* Slightly widen code blocks for better readability */
+.md-typeset pre {
+  border-radius: 6px;
+}

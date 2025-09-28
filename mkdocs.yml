@@ -1,0 +1,103 @@
+site_name: 기계학습과 딥러닝 노트
+site_description: "기계학습과 딥러닝" 강의 노트와 실습 자료를 정리한 지식 베이스
+site_url: https://<your-github-username>.github.io/<your-repo-name>/
+repo_url: https://github.com/<your-github-username>/<your-repo-name>
+repo_name: <your-github-username>/<your-repo-name>
+site_author: River
+copyright: "© {year} River"
+
+nav:
+  - 홈: index.md
+  - 모델 설명:
+      - 개요: models/index.md
+      - 템플릿: templates/model-template.md
+  - 수업 요약:
+      - 시작하기: lectures/index.md
+      - 템플릿: templates/lecture-template.md
+  - 실습:
+      - 길잡이: tutorials/index.md
+      - 템플릿: templates/tutorial-template.md
+  - Streamlit Demo: streamlit-demo/index.md
+  - About: about.md
+
+theme:
+  name: material
+  language: ko
+  font:
+    text: Pretendard
+    code: Fira Code
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: 다크 모드로 전환
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: 라이트 모드로 전환
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - toc.integrate
+    - toc.follow
+    - content.code.copy
+    - content.tabs.link
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+  custom_dir: overrides
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/<your-github-username>
+      name: GitHub
+  generator: false
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      inline_syntax: ['$', '\\(']
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
+  - tags
+  - git-revision-date-localized:
+      enable_creation_date: true
+      fallback_to_build_date: true
+
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+watch:
+  - overrides
+
